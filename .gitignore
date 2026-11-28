@@ -221,3 +221,19 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Deck build
+build/node_modules/
+build/render/
+~$*.pptx
+
+# CMIP data
+*.nc
+
+# _obsolete subdirs
+_obsolete
+
+# Claude Code session transcripts (large; contain the full conversation)
+.claude/*.jsonl
+.claude/*/
+!.claude/memory/
