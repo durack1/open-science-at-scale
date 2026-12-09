@@ -1,0 +1,97 @@
+institution,place,lat,lon,basis
+AER,"Lexington, MA, USA",42.45,-71.23,CMIP6 registry address
+AS-RCEC,"Taipei, Taiwan",25.04,121.61,CMIP6 registry address
+AWI,"Bremerhaven, Germany",53.54,8.58,CMIP6 registry address
+BCC,"Beijing, China",39.95,116.32,CMIP6 registry address
+BCCR,"Bergen, Norway",60.39,5.32,approximate (Bjerknes Centre)
+BMRC,"Melbourne, Australia",-37.81,144.96,approximate (Bureau of Meteorology Research Centre)
+BNU,"Beijing, China",39.96,116.36,approximate (Beijing Normal University)
+CAMS,"Beijing, China",39.95,116.32,CMIP6 registry address
+CAS,"Beijing, China",39.98,116.38,CMIP6 registry address
+CAU-GEOMAR,"Kiel, Germany",54.33,10.18,approximate
+CCCR-IITM,"Pune, India",18.53,73.85,CMIP6 registry address
+CCCma,"Victoria, BC, Canada",48.46,-123.31,approximate
+CCSR,"Tokyo, Japan",35.71,139.76,approximate (University of Tokyo)
+CCSR/NIES,"Tokyo, Japan",35.71,139.76,approximate (University of Tokyo)
+CERFACS,"Toulouse, France",43.60,1.44,approximate
+CMCC,"Lecce, Italy",40.35,18.17,CMIP6 registry address
+CNRM,"Toulouse, France",43.59,1.38,approximate
+CNRM-CERFACS,"Toulouse, France",43.59,1.38,approximate
+COLA,"Calverton, MD, USA",39.06,-76.94,approximate (COLA's location in the AMIP era)
+COLA-CFS/NCEP,"College Park, MD, USA",38.97,-76.93,approximate (NCEP)
+CSIRO,"Aspendale, Australia",-38.03,145.10,CMIP6 registry address (CSIRO-ARCCSS)
+CSIRO-ARCCSS,"Aspendale, Australia",-38.03,145.10,CMIP6 registry address
+CSIRO-COSIMA,"Aspendale, Australia",-38.03,145.10,approximate (CSIRO lead)
+CSIRO-QCCCE,"Aspendale, Australia",-38.03,145.10,approximate (CSIRO lead)
+CSU/Colorado State,"Fort Collins, CO, USA",40.57,-105.08,approximate
+DKRZ,"Hamburg, Germany",53.57,9.97,approximate
+DNM/INM,"Moscow, Russia",55.75,37.62,approximate
+DWD,"Offenbach, Germany",50.10,8.77,CMIP6 registry address
+E3SM-Project,"Livermore, CA, USA",37.69,-121.71,CMIP6 registry address (first listed lab)
+EC-Earth-Consortium,"Norrköping, Sweden",58.59,16.19,approximate (SMHI; notebook lead country Sweden)
+ECMWF,"Reading, UK",51.42,-0.95,approximate
+FIO,"Qingdao, China",36.07,120.38,approximate
+FIO-QLNM,"Qingdao, China",36.07,120.38,approximate
+Freie U. Berlin,"Berlin, Germany",52.45,13.29,approximate
+GFDL,"Princeton, NJ, USA",40.35,-74.66,approximate
+GISS,"New York, NY, USA",40.81,-73.96,approximate
+HAMMOZ-Consortium,"Zurich, Switzerland",47.38,8.55,CMIP6 registry address (ETH Zurich; notebook lead country Switzerland)
+"Hydrometeorological Centre, Moscow","Moscow, Russia",55.75,37.62,approximate
+IAP,"Beijing, China",39.98,116.38,approximate
+IAP/LASG,"Beijing, China",39.98,116.38,approximate
+ICHEC/SMHI,"Dublin, Ireland",53.34,-6.26,approximate (spreadsheet country Ireland)
+INGV,"Bologna, Italy",44.50,11.34,approximate
+INM,"Moscow, Russia",55.75,37.62,approximate
+IPSL,"Paris, France",48.85,2.35,approximate
+IPSL/LMD,"Paris, France",48.85,2.35,approximate
+JMA,"Tokyo, Japan",35.69,139.76,approximate
+KIOST,"Busan, South Korea",35.08,129.08,CMIP6 registry address
+LANL,"Los Alamos, NM, USA",35.88,-106.30,approximate
+LASG-CESS,"Beijing, China",39.98,116.38,approximate
+LLNL,"Livermore, CA, USA",37.69,-121.71,CMIP6 registry address
+LMD,"Paris, France",48.85,2.35,approximate
+MGO,"St Petersburg, Russia",59.97,30.30,approximate (Main Geophysical Observatory)
+MIROC,"Yokohama, Japan",35.32,139.65,CMIP6 registry address (JAMSTEC)
+MIUB,"Bonn, Germany",50.73,7.10,approximate (spreadsheet lead country South Korea)
+MOHC,"Exeter, UK",50.73,-3.47,CMIP6 registry address (Bracknell before 2003)
+MPI,"Hamburg, Germany",53.57,9.98,approximate
+MPI-M,"Hamburg, Germany",53.57,9.98,approximate
+MRI,"Tsukuba, Japan",36.05,140.12,approximate
+"Marshall Space Flight Centre, Huntsville, Alabama","Huntsville, AL, USA",34.66,-86.67,spreadsheet name
+NASA-GISS,"New York, NY, USA",40.81,-73.96,CMIP6 registry address
+NASA-GMAO,"Greenbelt, MD, USA",38.99,-76.85,approximate (Goddard)
+NASA-GSFC,"Greenbelt, MD, USA",38.99,-76.85,approximate (Goddard)
+NCAR,"Boulder, CO, USA",39.98,-105.27,approximate
+NCC,"Oslo, Norway",59.94,10.72,CMIP6 registry address
+NCEP,"College Park, MD, USA",38.97,-76.93,approximate
+NERC,"Harwell, UK",51.57,-1.31,CMIP6 registry address
+NICAM,"Yokohama, Japan",35.32,139.65,approximate (JAMSTEC)
+NIMR-KMA,"Seoul, South Korea",37.50,126.92,approximate (NIMR before its 2013 move to Jeju)
+NIMS-KMA,"Jeju, South Korea",33.25,126.56,CMIP6 registry address
+NIWA,"Wellington, New Zealand",-41.30,174.79,CMIP6 registry address
+NMC/ECMWF,"Reading, UK",51.42,-0.95,approximate (spreadsheet country UK; see note in notebook)
+NOAA-GFDL,"Princeton, NJ, USA",40.35,-74.66,approximate
+NRL,"Monterey, CA, USA",36.60,-121.87,approximate
+"NRL, Monterey","Monterey, CA, USA",36.60,-121.87,spreadsheet name
+NTU,"Taipei, Taiwan",25.02,121.54,approximate (National Taiwan University)
+NUIST,"Nanjing, China",32.20,118.71,approximate
+"Nat Meteorological Center, Washington","College Park, MD, USA",38.97,-76.93,"approximate (NMC, now NCEP)"
+PNNL,"Richland, WA, USA",46.34,-119.28,approximate
+PNNL-WACCEM,"Richland, WA, USA",46.34,-119.28,approximate
+RPN,"Montreal, Canada",45.47,-73.74,approximate (Dorval)
+RTE-RRTMGP-Consortium,"Lexington, MA, USA",42.45,-71.23,CMIP6 registry mailing address (AER)
+RUBISCO,"Oak Ridge, TN, USA",35.93,-84.31,CMIP6 registry address (first listed lab)
+SNU,"Seoul, South Korea",37.46,126.95,approximate
+SUNY,"Albany, NY, USA",42.69,-73.82,approximate
+THU,"Beijing, China",40.00,116.33,approximate (Tsinghua University)
+UA,"Tucson, AZ, USA",32.23,-110.95,CMIP6 registry address
+UCI,"Irvine, CA, USA",33.64,-117.84,approximate
+UCLA,"Los Angeles, CA, USA",34.07,-118.44,approximate
+UCSB,"Santa Barbara, CA, USA",34.41,-119.85,approximate
+UCSD,"La Jolla, CA, USA",32.87,-117.25,approximate (Scripps)
+UGAMP,"Reading, UK",51.44,-0.94,approximate
+UHH,"Hamburg, Germany",53.57,9.99,CMIP6 registry address
+ULAQ,"L'Aquila, Italy",42.35,13.40,approximate
+UNSW,"Sydney, Australia",-33.92,151.23,approximate
+Uillinois,"Urbana, IL, USA",40.11,-88.23,approximate
+Yonsei U,"Seoul, South Korea",37.57,126.94,approximate

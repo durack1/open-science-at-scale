@@ -122,5 +122,102 @@
     "South Korea": 3,
     "India": 1,
     "Switzerland": 1
-  }
+  },
+  "map_frames": [
+    {
+      "label": "AMIP1 to CMIP2",
+      "years": "1989\u20132000",
+      "institutions": 44,
+      "new": 0,
+      "new_institutions": [],
+      "countries": 11,
+      "partner_only_countries": 0,
+      "new_countries": [],
+      "earlier_not_now": 0
+    },
+    {
+      "label": "CMIP3",
+      "years": "2004",
+      "institutions": 16,
+      "new": 3,
+      "new_institutions": [
+        "BCCR",
+        "INGV",
+        "MIUB"
+      ],
+      "countries": 12,
+      "partner_only_countries": 0,
+      "new_countries": [
+        "Italy",
+        "Norway"
+      ],
+      "earlier_not_now": 24
+    },
+    {
+      "label": "CMIP5",
+      "years": "2011",
+      "institutions": 29,
+      "new": 12,
+      "new_institutions": [
+        "BCC",
+        "BNU",
+        "CAU-GEOMAR",
+        "CMCC",
+        "FIO",
+        "Freie U. Berlin",
+        "ICHEC/SMHI",
+        "NCC",
+        "NICAM",
+        "NIMR-KMA",
+        "ULAQ",
+        "UNSW"
+      ],
+      "countries": 13,
+      "partner_only_countries": 0,
+      "new_countries": [
+        "Ireland"
+      ],
+      "earlier_not_now": 25
+    },
+    {
+      "label": "CMIP6",
+      "years": "2018",
+      "institutions": 46,
+      "new": 23,
+      "new_institutions": [
+        "AER",
+        "AS-RCEC",
+        "AWI",
+        "CAMS",
+        "CAS",
+        "CCCR-IITM",
+        "DWD",
+        "E3SM-Project",
+        "EC-Earth-Consortium",
+        "HAMMOZ-Consortium",
+        "KIOST",
+        "LLNL",
+        "NERC",
+        "NIWA",
+        "NUIST",
+        "RTE-RRTMGP-Consortium",
+        "RUBISCO",
+        "SNU",
+        "THU",
+        "UA",
+        "UCI",
+        "UCSB",
+        "UHH"
+      ],
+      "countries": 17,
+      "partner_only_countries": 7,
+      "new_countries": [
+        "India",
+        "New Zealand",
+        "Sweden",
+        "Switzerland"
+      ],
+      "earlier_not_now": 31
+    }
+  ]
 }
